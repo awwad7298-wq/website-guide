@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دليلك لرفع المواقع وقانونيتها</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #24292e;
+            --accent-color: #007bff;
+            --bg-color: #f6f8fa;
+            --text-color: #333;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--primary-color);
+            color: var(--white);
+            padding: 2rem 1rem;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+
+        header p {
+            margin-top: 0.5rem;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        section {
+            background: var(--white);
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+        }
+
+        section:hover {
+            transform: translateY(-5px);
+        }
+
+        h2 {
+            color: var(--accent-color);
+            border-bottom: 2px solid var(--bg-color);
+            padding-bottom: 0.5rem;
+            margin-top: 0;
+        }
+
+        .step {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 1.5rem;
+        }
+
+        .step-number {
+            background: var(--accent-color);
+            color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-left: 1rem;
+            flex-shrink: 0;
+            font-weight: bold;
+        }
+
+        .step-content {
+            flex-grow: 1;
+        }
+
+        .legal-item {
+            background: #eef6ff;
+            border-right: 4px solid var(--accent-color);
+            padding: 1rem;
+            margin-bottom: 1rem;
+            border-radius: 0 8px 8px 0;
+        }
+
+        .legal-item strong {
+            display: block;
+            color: var(--primary-color);
+            margin-bottom: 0.3rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background: var(--primary-color);
+            color: var(--white);
+            margin-top: 4rem;
+        }
+
+        .rights {
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            header h1 { font-size: 1.8rem; }
+            section { padding: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>دليلك الشامل للمواقع الإلكترونية</h1>
+    <p>تعلم كيف ترفع موقعك وتتأكد من قانونيته بكل سهولة</p>
+</header>
+
+<div class="container">
+    <section id="github-guide">
+        <h2>كيف ترفع موقعك على GitHub Pages</h2>
+        
+        <div class="step">
+            <div class="step-number">1</div>
+            <div class="step-content">
+                <strong>إنشاء مستودع (Repository):</strong> سجل دخولك إلى GitHub وأنشئ مستودعاً جديداً باسم مشروعك.
+            </div>
+        </div>
+
+        <div class="step">
+            <div class="step-number">2</div>
+            <div class="step-content">
+                <strong>رفع الملفات:</strong> قم برفع ملفات موقعك (index.html وCSS والصور) مباشرة إلى المستودع.
+            </div>
+        </div>
+
+        <div class="step">
+            <div class="step-number">3</div>
+            <div class="step-content">
+                <strong>الإعدادات (Settings):</strong> اذهب إلى تبويب Settings في أعلى الصفحة.
+            </div>
+        </div>
+
+        <div class="step">
+            <div class="step-number">4</div>
+            <div class="step-content">
+                <strong>تفعيل الصفحات:</strong> اختر "Pages" من القائمة الجانبية، ثم حدد فرع (Main) واضغط Save.
+            </div>
+        </div>
+
+        <div class="step">
+            <div class="step-number">5</div>
+            <div class="step-content">
+                <strong>مبروك!</strong> سيظهر لك رابط موقعك في أعلى الصفحة خلال دقائق.
+            </div>
+        </div>
+    </section>
+
+    <section id="legal-guide">
+        <h2>كيف تتأكد أن موقعك قانوني؟</h2>
+        <p>القانونية ليست مجرد نصوص، بل هي حماية لك وللمستخدمين. إليك أهم النقاط:</p>
+        
+        <div class="legal-item">
+            <strong>سياسة الخصوصية (Privacy Policy)</strong>
+            وضّح للزوار ما هي البيانات التي تجمعها (مثل الكوكيز) وكيف تستخدمها.
+        </div>
+
+        <div class="legal-item">
+            <strong>حقوق الملكية الفكرية</strong>
+            لا تستخدم صوراً أو نصوصاً أو أكواداً محمية بحقوق النشر دون إذن أو رخصة.
+        </div>
+
+        <div class="legal-item">
+            <strong>شروط الخدمة (Terms of Use)</strong>
+            ضع اتفاقية توضح القواعد التي يجب على المستخدم اتباعها عند تصفح موقعك.
+        </div>
+
+        <div class="legal-item">
+            <strong>الأمان والتشفير</strong>
+            استخدام بروتوكول HTTPS ضروري جداً (GitHub يوفره لك تلقائياً).
+        </div>
+    </section>
+</div>
+
+<footer>
+    <p class="rights">جميع الحقوق محفوظة &copy; براء ابو عواد</p>
+    <p>تم التصميم بكل حب لتقديم الفائدة</p>
+</footer>
+
+</body>
+</html>
